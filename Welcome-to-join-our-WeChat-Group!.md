@@ -1,1 +1,1 @@
-![image](https://github.com/ohos-rs/ohos-rs/assets/32590310/7a5e665e-f13a-42a8-8c79-2aac04cf7234)
+![1271720081297_ pic](https://github.com/ohos-rs/ohos-rs/assets/32590310/c07a9905-576b-498e-a504-92e6087d5297)
