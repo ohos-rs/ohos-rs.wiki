@@ -1,1 +1,1 @@
-![8f6de26877f8e4ba91924091f86c606a](https://github.com/user-attachments/assets/6ecfc985-336d-41a7-98df-9ce3a5e1a5ef)
+![ecc78e06a325993ac5e4e45a9920648c](https://github.com/user-attachments/assets/94a104f3-a6d9-4803-9286-266a9ed7761a)
